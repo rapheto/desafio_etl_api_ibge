@@ -1,0 +1,257 @@
+[
+  {
+    "id": "4096",
+    "variavel": "Taxa de participação na força de trabalho, na semana de referência, das pessoas de 14 anos ou mais de idade",
+    "unidade": "%",
+    "resultados": [
+      {
+        "classificacoes": [
+          {
+            "id": "2",
+            "nome": "Sexo",
+            "categoria": {
+              "6794": "Total"
+            }
+          }
+        ],
+        "series": [
+          {
+            "localidade": {
+              "id": "1",
+              "nivel": {
+                "id": "N1",
+                "nome": "Brasil"
+              },
+              "nome": "Brasil"
+            },
+            "serie": {
+              "202504": "62.1"
+            }
+          }
+        ]
+      },
+      {
+        "classificacoes": [
+          {
+            "id": "2",
+            "nome": "Sexo",
+            "categoria": {
+              "4": "Homens"
+            }
+          }
+        ],
+        "series": [
+          {
+            "localidade": {
+              "id": "1",
+              "nivel": {
+                "id": "N1",
+                "nome": "Brasil"
+              },
+              "nome": "Brasil"
+            },
+            "serie": {
+              "202504": "72.0"
+            }
+          }
+        ]
+      },
+      {
+        "classificacoes": [
+          {
+            "id": "2",
+            "nome": "Sexo",
+            "categoria": {
+              "5": "Mulheres"
+            }
+          }
+        ],
+        "series": [
+          {
+            "localidade": {
+              "id": "1",
+              "nivel": {
+                "id": "N1",
+                "nome": "Brasil"
+              },
+              "nome": "Brasil"
+            },
+            "serie": {
+              "202504": "52.8"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4099",
+    "variavel": "Taxa de desocupação, na semana de referência, das pessoas de 14 anos ou mais de idade",
+    "unidade": "%",
+    "resultados": [
+      {
+        "classificacoes": [
+          {
+            "id": "2",
+            "nome": "Sexo",
+            "categoria": {
+              "6794": "Total"
+            }
+          }
+        ],
+        "series": [
+          {
+            "localidade": {
+              "id": "1",
+              "nivel": {
+                "id": "N1",
+                "nome": "Brasil"
+              },
+              "nome": "Brasil"
+            },
+            "serie": {
+              "202504": "5.1"
+            }
+          }
+        ]
+      },
+      {
+        "classificacoes": [
+          {
+            "id": "2",
+            "nome": "Sexo",
+            "categoria": {
+              "4": "Homens"
+            }
+          }
+        ],
+        "series": [
+          {
+            "localidade": {
+              "id": "1",
+              "nivel": {
+                "id": "N1",
+                "nome": "Brasil"
+              },
+              "nome": "Brasil"
+            },
+            "serie": {
+              "202504": "4.2"
+            }
+          }
+        ]
+      },
+      {
+        "classificacoes": [
+          {
+            "id": "2",
+            "nome": "Sexo",
+            "categoria": {
+              "5": "Mulheres"
+            }
+          }
+        ],
+        "series": [
+          {
+            "localidade": {
+              "id": "1",
+              "nivel": {
+                "id": "N1",
+                "nome": "Brasil"
+              },
+              "nome": "Brasil"
+            },
+            "serie": {
+              "202504": "6.2"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "12466",
+    "variavel": "Taxa de informalidade das pessoas de 14 anos ou mais de idade ocupadas na semana de referência",
+    "unidade": "%",
+    "resultados": [
+      {
+        "classificacoes": [
+          {
+            "id": "2",
+            "nome": "Sexo",
+            "categoria": {
+              "6794": "Total"
+            }
+          }
+        ],
+        "series": [
+          {
+            "localidade": {
+              "id": "1",
+              "nivel": {
+                "id": "N1",
+                "nome": "Brasil"
+              },
+              "nome": "Brasil"
+            },
+            "serie": {
+              "202504": "37.6"
+            }
+          }
+        ]
+      },
+      {
+        "classificacoes": [
+          {
+            "id": "2",
+            "nome": "Sexo",
+            "categoria": {
+              "4": "Homens"
+            }
+          }
+        ],
+        "series": [
+          {
+            "localidade": {
+              "id": "1",
+              "nivel": {
+                "id": "N1",
+                "nome": "Brasil"
+              },
+              "nome": "Brasil"
+            },
+            "serie": {
+              "202504": "39.2"
+            }
+          }
+        ]
+      },
+      {
+        "classificacoes": [
+          {
+            "id": "2",
+            "nome": "Sexo",
+            "categoria": {
+              "5": "Mulheres"
+            }
+          }
+        ],
+        "series": [
+          {
+            "localidade": {
+              "id": "1",
+              "nivel": {
+                "id": "N1",
+                "nome": "Brasil"
+              },
+              "nome": "Brasil"
+            },
+            "serie": {
+              "202504": "35.5"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]
